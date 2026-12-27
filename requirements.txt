@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+PyJWT
+passlib
+python-dotenv
+pytest
+httpx2
